@@ -1,0 +1,50 @@
+<h2>Update Book</h2>
+
+<form (ngSubmit)="updateBook()">
+  <label for="title">Title</label>
+  <input
+    id="title"
+    type="text"
+    name="title"
+    [(ngModel)]="book.title"
+    required
+  />
+
+  <label for="author">Author</label>
+  <input
+    id="author"
+    type="text"
+    name="author"
+    [(ngModel)]="book.author"
+    required
+  />
+
+  <label for="genre">Genre</label>
+  <input
+    id="genre"
+    type="text"
+    name="genre"
+    [(ngModel)]="book.genre"
+    required
+  />
+
+  <label for="year">Year</label>
+  <input
+    id="year"
+    type="number"
+    name="year"
+    [(ngModel)]="book.year"
+    required
+  />
+
+  <label for="description">Description</label>
+  <textarea
+    id="description"
+    name="description"
+    rows="5"
+    [(ngModel)]="book.description"
+    required
+  ></textarea>
+
+  <button type="submit">Save Changes</button>
+</form>

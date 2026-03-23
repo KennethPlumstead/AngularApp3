@@ -1,0 +1,11 @@
+<div *ngIf="book() as selectedBook" class="book-card">
+  <h2>{{ selectedBook.title }}</h2>
+  <p><strong>Author:</strong> {{ selectedBook.author }}</p>
+  <p><strong>Genre:</strong> {{ selectedBook.genre }}</p>
+  <p><strong>Year:</strong> {{ selectedBook.year }}</p>
+  <p><strong>Description:</strong> {{ selectedBook.description }}</p>
+
+  <button [routerLink]="['/book/update', selectedBook.id]">Update</button>
+  <button [routerLink]="['/book/delete', selectedBook.id]">Delete</button>
+  <button routerLink="/books">Back to Books</button>
+</div>

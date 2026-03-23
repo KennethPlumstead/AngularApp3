@@ -1,0 +1,11 @@
+<div *ngIf="book" class="book-card">
+  <h2>Delete Book</h2>
+  <p>
+    Are you sure you want to delete
+    <strong>{{ book.title }}</strong>
+    by {{ book.author }}?
+  </p>
+
+  <button (click)="deleteBook()">Yes, Delete</button>
+  <button routerLink="/books">Cancel</button>
+</div>

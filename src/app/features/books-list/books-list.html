@@ -1,0 +1,17 @@
+<h2>All Books</h2>
+
+<p><strong>Favorite Count:</strong> {{ bookService.favoriteCount() }}</p>
+
+<div *ngFor="let book of books()" class="book-card">
+  <h3>{{ book.title }}</h3>
+  <p><strong>Author:</strong> {{ book.author }}</p>
+  <p><strong>Genre:</strong> {{ book.genre }}</p>
+  <p><strong>Year:</strong> {{ book.year }}</p>
+
+  <button [routerLink]="['/books', book.id]">View Details</button>
+  <button [routerLink]="['/book/update', book.id]">Update</button>
+  <button [routerLink]="['/book/delete', book.id]">Delete</button>
+  <button (click)="toggleFavorite(book.id)">
+    {{ bookService.isFavorite(book.id) ? 'Remove Favorite' : 'Add Favorite' }}
+  </button>
+</div>
